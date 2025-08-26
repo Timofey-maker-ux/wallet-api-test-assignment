@@ -1,0 +1,12 @@
+[flake8]
+ignore = B008, E501, F722, F401
+exclude =
+    .git,
+    __pycache__,
+    build,
+    dist,
+    .venv,
+    venv,
+    migrations,
+    .pytest_cache,
+    tests
